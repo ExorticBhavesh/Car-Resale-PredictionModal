@@ -1,73 +1,168 @@
-# Welcome to your Lovable project
+# 🚗 Car Resale Price Prediction System
 
-## Project info
+A full-stack machine learning web application that predicts the resale price of a car based on key features such as present price, kilometers driven, and number of previous owners. The project integrates a machine learning regression model with a modern web interface and a Python backend.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+---
 
-## How can I edit this code?
+## 📌 Project Overview
 
-There are several ways of editing your application.
+Car resale price estimation is a common real-world problem in the automobile industry. This project aims to provide an accurate and user-friendly system that helps users estimate the resale value of a car using historical data and machine learning techniques.
 
-**Use Lovable**
+The application allows users to input car-related details through a web interface and instantly receive a predicted resale price.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+---
 
-Changes made via Lovable will be committed automatically to this repo.
+## 🛠️ Technologies Used
 
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
+### 🔹 Frontend
 - React
-- shadcn-ui
+- TypeScript
+- Vite
 - Tailwind CSS
 
-## How can I deploy this project?
+### 🔹 Backend
+- Python
+- Flask
+- Flask-CORS
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+### 🔹 Machine Learning
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
 
-## Can I connect a custom domain to my Lovable project?
+---
 
-Yes, you can!
+## 🧠 Machine Learning Approach
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+- Data preprocessing and cleaning
+- Feature selection and transformation
+- Regression model training
+- Model evaluation
+- Model serialization using Pickle
+- Real-time prediction via REST API
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+---
+
+## 📂 Project Structure
+
+CarSalesPredictionModal/
+│
+├── backend/
+│ ├── app.py
+│ ├── model/
+│ │ └── car_price_model.pkl
+│ ├── requirements.txt
+│ └── run.py
+│
+├── frontend/
+│ └── car-vision-engine-main/
+│ ├── index.html
+│ ├── package.json
+│ ├── vite.config.ts
+│ ├── tailwind.config.ts
+│ ├── src/
+│ │ ├── main.tsx
+│ │ ├── App.tsx
+│ │ ├── pages/
+│ │ │ └── Index.tsx
+│ │ ├── components/
+│ │ └── lib/
+│ └── public/
+│
+└── README.md
+
+
+---
+
+## ⚙️ Setup Instructions
+
+### ✅ Prerequisites
+- Python 3.9+
+- Node.js (v18+ recommended)
+- npm
+
+---
+
+## ▶️ Backend Setup (Flask)
+
+1. Navigate to backend folder:
+```bash
+cd backend
+Install dependencies:
+
+pip install -r requirements.txt
+Run the Flask server:
+
+python run.py
+Backend will start at:
+
+http://127.0.0.1:5000
+▶️ Frontend Setup (React)
+Navigate to frontend folder:
+
+cd frontend/car-vision-engine-main
+Install dependencies:
+
+npm install
+Start development server:
+
+npm run dev
+Frontend will start at:
+
+http://localhost:5173
+🔗 API Endpoint
+Predict Car Price
+URL: /predict
+Method: POST
+Content-Type: application/json
+
+Sample Request:
+
+{
+  "present_price": 5.5,
+  "kms_driven": 45000,
+  "owner": 1
+}
+Sample Response:
+
+{
+  "prediction": 4.12
+}
+🎯 Features
+User-friendly interface
+
+Real-time price prediction
+
+Machine learning regression model
+
+Clean frontend-backend separation
+
+Scalable architecture
+
+🌍 Real-World Applications
+Online car resale platforms
+
+Used car dealerships
+
+Price comparison tools
+
+Automobile market analysis
+
+🚀 Future Enhancements
+Add more features (fuel type, transmission, brand, year)
+
+Improve model accuracy
+
+User authentication
+
+Database integration
+
+Cloud deployment
+
+📸 Screenshots
+(Add screenshots of UI, prediction result, and architecture diagram here)
+
+👨‍🎓 Author
+Bhavesh Chaudhary
+Student Project – Machine Learning & Web Development
